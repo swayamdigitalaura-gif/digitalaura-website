@@ -10,6 +10,7 @@ export interface BlogPost {
   metaDescription: string;
   category: string;
   date: string;        // ISO
+  updated?: string;    // ISO: when the content last changed materially; feeds schema dateModified (falls back to date)
   dateDisplay: string;
   readTime: string;
   author: string;
@@ -52,6 +53,7 @@ const ALL_POSTS: BlogPost[] = [
     metaDescription: "How SEO works in 2026: Google AI Overviews, AEO, GEO and the ranking factors that still matter. A practical strategy guide for Indian businesses, not recycled tips.",
     category: "SEO Strategy",
     date: "2026-08-14",
+    updated: "2026-12-04",
     dateDisplay: "Aug 14, 2026",
     readTime: "9 min read",
     author: AUTHOR,
@@ -75,7 +77,7 @@ const ALL_POSTS: BlogPost[] = [
 <h3>1. Google answers a growing share of queries before anyone clicks anything</h3>
 <p>AI Overviews sit above the traditional blue links for a large and growing portion of informational searches. For queries like "what is technical SEO" or "how long does SEO take," Google increasingly generates a synthesized answer directly on the results page, sourced from a handful of pages it trusts — Google documents how these AI-powered results work and what makes a page eligible in its own Search Central guidance on AI features. If your content isn't structured to be quotable, you're invisible for that query even if you'd otherwise rank #1 in the traditional list below.</p>
 <h3>2. AI chat tools are a real, growing discovery channel</h3>
-<p>People are asking ChatGPT, Perplexity, and Gemini questions they used to type into Google — "who's a good SEO agency in Ahmedabad," "what's the difference between Shopify and WooCommerce." These tools generate answers from their training data and, increasingly, live web retrieval. If your site isn't structured for an AI model to read, understand, and trust, you don't exist in that conversation. We go deeper on exactly what separates these two channels in our <a href="/blog/aeo-vs-geo-vs-llmo-explained/">AEO vs GEO vs LLMO breakdown</a>.</p>
+<p>People are asking ChatGPT, Perplexity, and Gemini questions they used to type into Google — "who's a good SEO agency in Ahmedabad," "what's the difference between Shopify and WooCommerce." These tools generate answers from their training data and, increasingly, live web retrieval. If your site isn't structured for an AI model to read, understand, and trust, you don't exist in that conversation. We go deeper on exactly what separates these two channels in our <a href="/blog/aeo-vs-geo-vs-llmo-explained/">AEO vs GEO vs LLMO breakdown</a>. To get your own business into those answers, follow our step-by-step guide to <a href="/blog/how-to-list-your-business-on-chatgpt/">listing your business on ChatGPT</a>.</p>
 
 <h2>SEO, AEO, and GEO: how they actually relate</h2>
 <p>These aren't three separate disciplines competing for your budget — they're three outcomes of largely the same underlying work, done properly.</p>
@@ -5934,6 +5936,7 @@ Allow: /</code></pre>
     metaDescription: "A manufacturer website checklist for B2B buyers: capabilities, certifications, product pages, spec sheets, RFQ form fields, speed and trust signals that win RFQs.",
     category: "Website Development",
     date: "2026-10-23",
+    updated: "2026-12-04",
     dateDisplay: "Oct 23, 2026",
     readTime: "11 min read",
     author: AUTHOR,
@@ -6073,7 +6076,7 @@ Allow: /</code></pre>
 </ul>
 
 <h2>Next steps</h2>
-<p>If you answered no to several of these, start with capability pages and the RFQ form, since they usually bring the biggest change. If you would like us to review your site against this checklist, talk to our team. You can also read <a href="/blog/website-features-that-generate-leads/">website features that generate leads</a> and the <a href="/blog/website-development-cost-ahmedabad-guide/">guide to website cost</a> before you plan the project.</p>
+<p>If you answered no to several of these, start with capability pages and the RFQ form, since they usually bring the biggest change. If you would like us to review your site against this checklist, talk to our team. You can also read <a href="/blog/website-features-that-generate-leads/">website features that generate leads</a> and the <a href="/blog/website-development-cost-ahmedabad-guide/">guide to website cost</a>, and see how the site fits with <a href="/blog/digital-marketing-for-manufacturers-exporters-ahmedabad/">digital marketing for manufacturers and exporters</a>, before you plan the project.</p>
 `,
     faqs: [
       { q: "What should a manufacturer website include?", a: "Specific capability pages, product pages with specifications, certifications, industries served, real plant photos, client references, downloadable catalogues and spec sheets, and a request-for-quote form with file upload." },
@@ -6660,6 +6663,7 @@ Allow: /</code></pre>
     metaDescription: "B2B SEO services for Gujarat manufacturers: how buyers search, which pages to build, how to capture RFQs and what an SEO agency should deliver. Plain and practical.",
     category: "SEO Strategy",
     date: "2026-11-27",
+    updated: "2026-12-04",
     dateDisplay: "Nov 27, 2026",
     readTime: "10 min read",
     author: AUTHOR,
@@ -6767,7 +6771,7 @@ Allow: /</code></pre>
 <li>Add capabilities, certifications and two project examples.</li>
 <li>Set up RFQ tracking before you change anything else.</li>
 </ol>
-<p>If you would like us to review your site against this list, request a <a href="/seo/free-audit/">free SEO audit</a>.</p>
+<p>If you would like us to review your site against this list, request a <a href="/seo/free-audit/">free SEO audit</a>. For the full picture, including Google Ads, LinkedIn and RFQ tracking, read our guide to <a href="/blog/digital-marketing-for-manufacturers-exporters-ahmedabad/">digital marketing for manufacturers and exporters</a>.</p>
 `,
     faqs: [
       { q: "What is B2B SEO for manufacturers?", a: "It is the work of making your factory's products and capabilities findable on Google by industrial buyers. It includes product and application pages, technical fixes, spec sheets that search engines can read, trust signals such as certifications and a tracked RFQ process." },
@@ -6792,6 +6796,7 @@ Allow: /</code></pre>
     metaDescription: "Citation building explained: what citations are, which directories matter in India, how to keep your name, address and phone consistent and when to ask for help.",
     category: "Local SEO",
     date: "2026-11-27",
+    updated: "2026-12-04",
     dateDisplay: "Nov 27, 2026",
     readTime: "9 min read",
     author: AUTHOR,
@@ -6818,7 +6823,7 @@ Allow: /</code></pre>
 </ul>
 
 <h2>Why citations still matter in 2026</h2>
-<p>Citations are one of several signals Google uses for local results, alongside your Google Business Profile, reviews, website relevance and distance. They will not carry a weak profile alone, but inconsistent details can hold a good one back. They also matter beyond Google: AI assistants and map apps pull business details from listings they trust. Our <a href="/blog/local-seo-strategies-2026/">local SEO strategies guide</a> shows where citations fit in the bigger picture.</p>
+<p>Citations are one of several signals Google uses for local results, alongside your Google Business Profile, reviews, website relevance and distance. They will not carry a weak profile alone, but inconsistent details can hold a good one back. They also matter beyond Google: <a href="/blog/how-to-list-your-business-on-chatgpt/">AI assistants</a> and map apps pull business details from listings they trust. Our <a href="/blog/local-seo-strategies-2026/">local SEO strategies guide</a> shows where citations fit in the bigger picture.</p>
 
 <h2>Step 1: Decide your one correct NAP</h2>
 <p>Write down the exact business name, address and phone number you will use everywhere, then copy it character for character. Small differences count.</p>
@@ -7030,6 +7035,7 @@ Allow: /</code></pre>
     metaDescription: "How to list your business on ChatGPT: claim a profile in Business Hub (beta) and earn mentions with SEO. Honest steps for Ahmedabad firms, with limits and tracking.",
     category: "AI Search",
     date: "2026-11-28",
+    updated: "2026-12-04",
     dateDisplay: "Nov 28, 2026",
     readTime: "10 min read",
     author: AUTHOR,
@@ -7302,6 +7308,7 @@ Allow: /</code></pre>
     metaDescription: "Zero-click search explained: how AI Overviews change clicks, what to measure instead, and seven practical ways to earn leads when people get answers on Google now.",
     category: "AI Search",
     date: "2026-11-29",
+    updated: "2026-12-04",
     dateDisplay: "Nov 29, 2026",
     readTime: "9 min read",
     author: AUTHOR,
@@ -7327,7 +7334,7 @@ Allow: /</code></pre>
 <li><strong>Featured snippets</strong> that quote a paragraph or list from a page.</li>
 <li><strong>Local packs and map results</strong> that show a phone number, hours and reviews.</li>
 <li><strong>Knowledge panels</strong> and "People also ask" boxes.</li>
-<li><strong>AI assistants</strong> such as ChatGPT, which answer in the chat window.</li>
+<li><a href="/blog/how-to-list-your-business-on-chatgpt/"><strong>AI assistants</strong> such as ChatGPT</a>, which answer in the chat window.</li>
 </ul>
 
 <h2>Which searches lose clicks, and which keep them</h2>
@@ -9693,6 +9700,7 @@ Allow: /</code></pre>
     metaDescription: "Digital marketing for manufacturers and exporters in Ahmedabad: product pages, SEO, Google Ads, LinkedIn, RFQ forms and tracking that bring more export enquiries.",
     category: "Digital Marketing",
     date: "2026-11-28",
+    updated: "2026-12-04",
     dateDisplay: "Nov 28, 2026",
     readTime: "13 min read",
     author: AUTHOR,

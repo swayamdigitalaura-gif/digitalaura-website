@@ -105,7 +105,7 @@ const StaticSeoPostView = ({ post }: { post: BlogPost }) => {
           headline: post.title,
           description: post.metaDescription,
           datePublished: post.date,
-          dateModified: post.date,
+          dateModified: post.updated || post.date,
           author: { "@type": "Person", name: "Sambhav Shah", jobTitle: "Founder & CEO, Digital Aura", url: `${SITE}/about/`, sameAs: ["https://www.linkedin.com/in/sambhav-shah/", "https://www.instagram.com/sambhavshah2/"] },
           publisher: { "@type": "Organization", name: "Digital Aura", url: SITE, logo: { "@type": "ImageObject", url: `${SITE}/logos/digital-aura-logo.png` } },
           mainEntityOfPage: canonicalUrl,

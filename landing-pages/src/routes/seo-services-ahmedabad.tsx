@@ -2023,7 +2023,8 @@ function SEOGuides() {
     { t: "Why your website is not showing on Google", d: "12 checks for indexing, noindex, canonicals and thin pages.", href: "/blog/why-website-not-showing-on-google-ahmedabad/", from: "2026-11-26" },
     { t: "B2B SEO for manufacturers in Gujarat", d: "Product pages, RFQ paths and trust signals that win enquiries.", href: "/blog/b2b-seo-manufacturers-gujarat-guide/", from: "2026-11-27" },
     { t: "Ecommerce SEO checklist for 2026", d: "40 checks for categories, products, speed and tracking.", href: "/blog/ecommerce-seo-checklist-2026/", from: "2026-11-28" },
-    { t: "How to get your business found on ChatGPT", d: "Eight steps to be easier for AI tools to find and trust.", href: "/blog/how-to-list-your-business-on-chatgpt/", from: "2026-11-28" },
+    { t: "How to get your business found on ChatGPT", d: "Claim your ChatGPT Business Hub profile and earn mentions with SEO.", href: "/blog/how-to-list-your-business-on-chatgpt/", from: "2026-11-28" },
+    { t: "Digital marketing for manufacturers and exporters", d: "SEO, Google Ads, LinkedIn and RFQ tracking in one plan.", href: "/blog/digital-marketing-for-manufacturers-exporters-ahmedabad/", from: "2026-11-28" },
     { t: "Local SEO citation building", d: "Clean listings with a consistent name, address and phone.", href: "/blog/local-seo-citation-building-ahmedabad/", from: "2026-11-27" },
   ];
   return (

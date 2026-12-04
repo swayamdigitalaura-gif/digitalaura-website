@@ -32,7 +32,7 @@ export const wave4Extras: Record<string, Enhancement> = {
   seoManufacturers: sec("search-in-the-sales-process", "Where search sits in a long B2B sales process", [
     "Industrial sales rarely close on one visit. A buyer may find you through search, check the catalogue, ask colleagues, and come back weeks later to request a quote. Search brings the first visit, but the site has to keep working through the whole decision, with clear specifications, proof of capability and an easy next step.",
     "That is why the pages that support enquiries matter as much as the pages that rank. A [website designed for manufacturers](/website-design-for-manufacturers-ahmedabad/) covers catalogue structure and quote requests, and a focused [Google Ads campaign](/google-ads-agency-ahmedabad) can capture buyers who are looking for a supplier today. Our [technical SEO practices guide](/blog/technical-seo-practices-2026/) helps keep large catalogues crawlable.",
-    "Our [SEO services](/seo-services-ahmedabad) bring these pieces together around your products and your buyers.",
+    "Our [SEO services](/seo-services-ahmedabad) bring these pieces together around your products and your buyers, and our guide to [digital marketing for manufacturers and exporters](/blog/digital-marketing-for-manufacturers-exporters-ahmedabad/) shows how ads, LinkedIn and follow-up fit around them.",
   ], "qualified-leads"),
 
   /* ───────────── Google Ads cluster ───────────── */
@@ -147,7 +147,7 @@ export const wave4Extras: Record<string, Enhancement> = {
   ], "local-seo"),
   websiteManufacturers: sec("site-and-buyer-search", "How the site connects to buyer search", [
     "A manufacturer's site works with search, not instead of it. Buyers find it through product and supplier searches, then judge it on specifications, proof and how easy it is to request a quote.",
-    "Read how this works in [SEO for manufacturers and B2B](/seo/manufacturers-b2b-gujarat/). For buyers searching for a supplier today, [Google Ads](/google-ads-agency-ahmedabad) can add enquiries while organic rankings build.",
+    "Read how this works in [SEO for manufacturers and B2B](/seo/manufacturers-b2b-gujarat/). For buyers searching for a supplier today, [Google Ads](/google-ads-agency-ahmedabad) can add enquiries while organic rankings build. The full channel plan is in our guide to [digital marketing for manufacturers and exporters](/blog/digital-marketing-for-manufacturers-exporters-ahmedabad/).",
     "Large catalogues need structure and speed, which are part of the build described in our [website development cost guide](/website-development-cost-ahmedabad/) and [website development services in Ahmedabad](/website-development-services-ahmedabad/) page. Keep it healthy afterwards with [maintenance and AMC](/website-maintenance-amc-ahmedabad/).",
   ], "rfq"),
   webDentists: sec("dental-website-basics", "What a dental website should do in its first ten seconds", [

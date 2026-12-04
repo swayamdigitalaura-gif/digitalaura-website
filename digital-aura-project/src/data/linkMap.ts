@@ -36,6 +36,8 @@ const GUIDES_ALL: Record<Exclude<Topic, "web">, Guide[]> = {
     { slug: "why-website-not-showing-on-google-ahmedabad", title: "Why Your Website Is Not Showing on Google: 12 Checks" },
     { slug: "ecommerce-seo-checklist-2026", title: "Ecommerce SEO Checklist for Online Stores (2026)" },
     { slug: "b2b-seo-manufacturers-gujarat-guide", title: "B2B SEO for Manufacturers in Gujarat: Getting RFQs From Google" },
+    { slug: "how-to-list-your-business-on-chatgpt", title: "How to List Your Business on ChatGPT: Steps for Ahmedabad Businesses" },
+    { slug: "digital-marketing-for-manufacturers-exporters-ahmedabad", title: "Digital Marketing for Manufacturers and Exporters in Ahmedabad: Getting RFQs and Export Enquiries" },
   ],
   gads: [
     { slug: "google-ads-strategy-checklist-2026", title: "Google Ads Strategy Checklist for 2026" },
